@@ -1,0 +1,27 @@
+name: Avvisa i motori (IndexNow)
+on:
+  push:
+    branches: [main]
+    paths: ["blog/**", "sitemap.xml", "index.html"]
+  workflow_dispatch:
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Attendi il deploy di Vercel
+        run: sleep 90
+      - name: Invia gli URL cambiati (o tutta la sitemap)
+        run: |
+          KEY=$(cat _blog/indexnow-key.txt)
+          CHANGED=$(git diff --name-only HEAD~1 HEAD -- blog | grep 'index.html$' | sed -E 's#^blog/(.*)index.html$#https://lascito.eu/blog/\1#' | sort -u || true)
+          if [ -z "$CHANGED" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            CHANGED=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -E 's#</?loc>##g')
+          fi
+          CHANGED=$(printf '%s\nhttps://lascito.eu/sitemap.xml\n' "$CHANGED" | sort -u)
+          LIST=$(printf '%s\n' $CHANGED | jq -R . | jq -s -c .)
+          echo "URL: $LIST"
+          curl -sS -w "\nIndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"lascito.eu\",\"key\":\"$KEY\",\"keyLocation\":\"https://lascito.eu/$KEY.txt\",\"urlList\":$LIST}"
