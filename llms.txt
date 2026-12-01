@@ -1,0 +1,11 @@
+# Lascito
+
+> Lascito raccoglie a voce come il fondatore guida l'azienda, lo ordina con l'intelligenza artificiale e lo consegna a chi viene dopo, con tempi e destinatari scelti da lui. Non sostituisce il testamento: lo affianca. Programma pilota su invito. Progetto di Ivano Sciretta.
+
+- [Il progetto](https://lascito.eu/): cos'è Lascito e come funziona
+- [Lista d'attesa](https://lascito.eu/#lista): programma pilota per 10 famiglie
+
+## Blog
+- [Passaggio generazionale: perché il testamento non basta](https://lascito.eu/blog/passaggio-generazionale-testamento-non-basta/): Il testamento dice chi riceve l'azienda. Non dice come si guida. Cosa resta fuori dai documenti e come metterlo al sicuro.
+- [Il sapere del fondatore: come non perderlo quando lascia l'azienda](https://lascito.eu/blog/sapere-del-fondatore-come-non-perderlo/): La parte più preziosa di un'impresa familiare spesso vive in una sola testa. Come riconoscerla, raccoglierla e consegnarla senza disperderla.
+- [12 domande da fare a chi ha fondato l'azienda, prima che sia tardi](https://lascito.eu/blog/domande-da-fare-al-fondatore/): Una traccia pratica per figli, successori e collaboratori: le domande che aprono i racconti utili, divise per tema e pronte da usare.
