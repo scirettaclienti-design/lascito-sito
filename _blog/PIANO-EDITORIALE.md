@@ -21,21 +21,20 @@ Tono: concreto, caldo, mai da manuale. Frasi brevi, esempi di bottega (clienti, 
 
 ## Temi in coda (in ordine; si aggiorna togliendo quelli fatti)
 
-1. I primi 100 giorni del successore: cosa fare e cosa non toccare
-2. Patto di famiglia: cos'è, a cosa serve e cosa non risolve (rimanda al notaio)
-3. Il ruolo del commercialista nel passaggio generazionale
-4. Come parlare di successione in famiglia senza litigare
-5. Le regole non scritte di un'azienda: come riconoscerle prima che spariscano
-6. Clienti storici: come passarli al successore senza perderli
-7. Il rapporto con la banca quando cambia chi firma
-8. Quando il successore non è un figlio: manager esterni e passaggi fuori famiglia
-9. Registrare i racconti del fondatore: guida pratica (tempi, domande, riservatezza)
-10. Family office e trasmissione del sapere: oltre il patrimonio
-11. Cosa succede se il fondatore si ferma all'improvviso: il piano di continuità
-12. Le persone chiave: mappare chi sa cosa in azienda
-13. Storie di bottega: «La misura da controllare per prima»
-14. Riservatezza: cosa dire ai figli, cosa ai collaboratori, cosa a nessuno
-15. Intelligenza artificiale e memoria d'impresa: cosa può fare e cosa non deve fare
+1. Patto di famiglia: cos'è, a cosa serve e cosa non risolve (rimanda al notaio)
+2. Il ruolo del commercialista nel passaggio generazionale
+3. Come parlare di successione in famiglia senza litigare
+4. Le regole non scritte di un'azienda: come riconoscerle prima che spariscano
+5. Clienti storici: come passarli al successore senza perderli
+6. Il rapporto con la banca quando cambia chi firma
+7. Quando il successore non è un figlio: manager esterni e passaggi fuori famiglia
+8. Registrare i racconti del fondatore: guida pratica (tempi, domande, riservatezza)
+9. Family office e trasmissione del sapere: oltre il patrimonio
+10. Cosa succede se il fondatore si ferma all'improvviso: il piano di continuità
+11. Le persone chiave: mappare chi sa cosa in azienda
+12. Storie di bottega: «La misura da controllare per prima»
+13. Riservatezza: cosa dire ai figli, cosa ai collaboratori, cosa a nessuno
+14. Intelligenza artificiale e memoria d'impresa: cosa può fare e cosa non deve fare
 
 Quando la coda finisce, proporre 5 temi nuovi coerenti con le rubriche, controllando che non si sovrappongano a quelli pubblicati.
 

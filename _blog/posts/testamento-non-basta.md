@@ -2,6 +2,7 @@
 title: Passaggio generazionale: perché il testamento non basta
 description: Il testamento dice chi riceve l'azienda. Non dice come si guida. Cosa resta fuori dai documenti e come metterlo al sicuro.
 date: 2026-12-01
+updated: 2026-12-08
 slug: passaggio-generazionale-testamento-non-basta
 tags: [Passaggio generazionale, Successione, Fondatori]
 ---
@@ -30,7 +31,7 @@ Poi c'è tutto quello che il fondatore sa e che non è scritto da nessuna parte.
 - quale persona in officina sa dove sta ogni cosa, e cosa succede se se ne va;
 - quali errori sono già stati fatti, quanto sono costati e cosa hanno insegnato.
 
-Nessuno di questi punti finisce in un testamento. Eppure sono quelli che il successore cercherà nei primi cento giorni, quando il telefono suona e la persona che sapeva rispondere non c'è più.
+Nessuno di questi punti finisce in un testamento. Eppure sono quelli che il successore cercherà nei [primi cento giorni in azienda](/blog/entrare-azienda-di-famiglia-primi-100-giorni/), quando il telefono suona e la persona che sapeva rispondere non c'è più.
 
 > Il testamento dice chi riceve l'azienda. Non dice come si guida.
 
