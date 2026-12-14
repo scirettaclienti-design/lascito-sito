@@ -1,6 +1,7 @@
 // Lascito · blog statico, senza dipendenze.
 // Uso (dalla cartella lascito-sito):  node _blog/build.mjs
 // Scrive: blog/index.html, blog/<slug>/index.html, blog/feed.xml, sitemap.xml, llms.txt
+// Ogni articolo chiude con «## Domande frequenti» (3-4 domande «###»): vengono anche in JSON-LD FAQPage.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -43,6 +44,16 @@ function frontmatter(txt) {
 }
 const dataIt = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" });
 
+// FAQ: la sezione «## Domande frequenti» del testo (ogni domanda è un «###», la risposta sono i paragrafi sotto)
+// diventa anche lo schema FAQPage. Il testo resta l'unica fonte: nessun campo da tenere allineato a mano.
+const piano = (t) => t.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/\*\*([^*]+)\*\*/g, "$1").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1$2").replace(/\s+/g, " ").trim();
+function estraiFaq(body) {
+  const m = body.match(/^##\s+Domande frequenti\s*$([\s\S]*?)(?=^##\s(?!#)|(?![\s\S]))/m); if (!m) return [];
+  return m[1].split(/^###\s+/m).slice(1).map((blocco) => {
+    const [q, ...r] = blocco.split("\n"); return { q: piano(q), a: piano(r.join(" ")) };
+  }).filter((x) => x.q && x.a);
+}
+
 // ---------- articoli ----------
 const dir = join(ROOT, "_blog/posts");
 const posts = readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
@@ -50,7 +61,10 @@ const posts = readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
   for (const k of ["title", "description", "date", "slug"]) if (!meta[k]) throw new Error(`${f}: manca ${k}`);
   if (meta.description.length > 160) console.warn(`! ${f}: description di ${meta.description.length} caratteri (meglio ≤ 155)`);
   const html = md(body); const parole = body.split(/\s+/).filter(Boolean).length;
-  return { ...meta, updated: meta.updated || meta.date, html, minuti: Math.max(1, Math.round(parole / 220)), url: `${SITE}/blog/${meta.slug}/` };
+  const faq = estraiFaq(body);
+  if (!faq.length) console.warn(`! ${f}: nessuna sezione «## Domande frequenti» (3-4 domande con ### per ognuna): manca lo schema FAQPage`);
+  else if (faq.length < 3 || faq.length > 5) console.warn(`! ${f}: ${faq.length} domande nelle FAQ (meglio 3-4)`);
+  return { ...meta, updated: meta.updated || meta.date, html, faq, minuti: Math.max(1, Math.round(parole / 220)), url: `${SITE}/blog/${meta.slug}/` };
 }).filter((p) => !p.draft).sort((a, b) => b.date.localeCompare(a.date));
 
 // ---------- impaginazione condivisa ----------
@@ -155,6 +169,7 @@ for (const p of posts) {
         datePublished: p.date, dateModified: p.updated, image: SITE + "/og.jpg", keywords: p.tags.join(", "), author: { "@type": "Person", ...AUTORE }, publisher: ORG },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Lascito", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Blog", item: SITE + "/blog/" }, { "@type": "ListItem", position: 3, name: p.title, item: p.url }] },
+      ...(p.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })) }] : []),
     ],
   }) + `
 <main class="wrap"><article><header><nav class="crumb" aria-label="Percorso"><a href="/">Lascito</a> / <a href="/blog/">Blog</a></nav><span class="eyebrow">${esc(p.tags[0] ?? "Lascito")}</span><h1>${esc(p.title)}</h1><p class="lead">${esc(p.description)}</p><p class="meta">${esc(AUTORE.name)} · <time datetime="${p.date}">${dataIt(p.date)}</time> · ${p.minuti} min di lettura</p></header>
