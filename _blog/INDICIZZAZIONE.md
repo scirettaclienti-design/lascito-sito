@@ -5,3 +5,4 @@ Una riga per ogni controllo. Metodo: ricerca web «site:lascito.eu» e titolo es
 | Data | Articoli pubblicati | Trovati in ricerca | Note |
 |---|---|---|---|
 | 2026-12-08 | 4 (nuovo: entrare-azienda-di-famiglia-primi-100-giorni) | 0 su 4 | «site:lascito.eu» non restituisce pagine del dominio; nessun titolo trovato. Sito giovane (primo articolo 28/11): verificare in Search Console e Bing Webmaster Tools lo stato delle sitemap. |
+| 2026-12-15 | 5 (nuovo: patto-di-famiglia-cos-e) | 0 su 5 | «site:lascito.eu» e i cinque titoli esatti non restituiscono pagine del dominio. Deploy Vercel e invio IndexNow riusciti; lettura della pagina pubblica dal server non autorizzata in questa esecuzione. Da guardare in Search Console: stato della sitemap e «Controllo URL» sul nuovo articolo. |
