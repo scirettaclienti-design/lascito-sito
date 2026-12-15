@@ -21,20 +21,19 @@ Tono: concreto, caldo, mai da manuale. Frasi brevi, esempi di bottega (clienti, 
 
 ## Temi in coda (in ordine; si aggiorna togliendo quelli fatti)
 
-1. Patto di famiglia: cos'è, a cosa serve e cosa non risolve (rimanda al notaio)
-2. Il ruolo del commercialista nel passaggio generazionale
-3. Come parlare di successione in famiglia senza litigare
-4. Le regole non scritte di un'azienda: come riconoscerle prima che spariscano
-5. Clienti storici: come passarli al successore senza perderli
-6. Il rapporto con la banca quando cambia chi firma
-7. Quando il successore non è un figlio: manager esterni e passaggi fuori famiglia
-8. Registrare i racconti del fondatore: guida pratica (tempi, domande, riservatezza)
-9. Family office e trasmissione del sapere: oltre il patrimonio
-10. Cosa succede se il fondatore si ferma all'improvviso: il piano di continuità
-11. Le persone chiave: mappare chi sa cosa in azienda
-12. Storie di bottega: «La misura da controllare per prima»
-13. Riservatezza: cosa dire ai figli, cosa ai collaboratori, cosa a nessuno
-14. Intelligenza artificiale e memoria d'impresa: cosa può fare e cosa non deve fare
+1. Il ruolo del commercialista nel passaggio generazionale
+2. Come parlare di successione in famiglia senza litigare
+3. Le regole non scritte di un'azienda: come riconoscerle prima che spariscano
+4. Clienti storici: come passarli al successore senza perderli
+5. Il rapporto con la banca quando cambia chi firma
+6. Quando il successore non è un figlio: manager esterni e passaggi fuori famiglia
+7. Registrare i racconti del fondatore: guida pratica (tempi, domande, riservatezza)
+8. Family office e trasmissione del sapere: oltre il patrimonio
+9. Cosa succede se il fondatore si ferma all'improvviso: il piano di continuità
+10. Le persone chiave: mappare chi sa cosa in azienda
+11. Storie di bottega: «La misura da controllare per prima»
+12. Riservatezza: cosa dire ai figli, cosa ai collaboratori, cosa a nessuno
+13. Intelligenza artificiale e memoria d'impresa: cosa può fare e cosa non deve fare
 
 Quando la coda finisce, proporre 5 temi nuovi coerenti con le rubriche, controllando che non si sovrappongano a quelli pubblicati.
 

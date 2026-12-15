@@ -2,7 +2,7 @@
 title: Passaggio generazionale: perché il testamento non basta
 description: Il testamento dice chi riceve l'azienda. Non dice come si guida. Cosa resta fuori dai documenti e come metterlo al sicuro.
 date: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-15
 slug: passaggio-generazionale-testamento-non-basta
 tags: [Passaggio generazionale, Successione, Fondatori]
 ---
@@ -19,7 +19,7 @@ Con gli strumenti giuridici passano le cose che si possono scrivere in un atto:
 - gli accordi tra eredi, quando ci sono;
 - i beni personali separati da quelli dell'impresa.
 
-È la parte che si vede. Ed è indispensabile: un passaggio senza basi legali chiare è un passaggio che finisce in lite.
+È la parte che si vede. Ed è indispensabile: un passaggio senza basi legali chiare è un passaggio che finisce in lite. Quando l'azienda va a un solo figlio, uno degli strumenti da valutare con il notaio è il [patto di famiglia](/blog/patto-di-famiglia-cos-e/), che si firma tutti insieme finché il fondatore è in vita.
 
 ## Cosa resta fuori
 
