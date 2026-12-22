@@ -2,6 +2,7 @@
 title: Patto di famiglia: cos'è, a cosa serve e cosa non risolve
 description: Cos'è il patto di famiglia, chi deve firmarlo e cosa succede ai figli che non ricevono l'azienda. E le domande che restano aperte dopo il notaio.
 date: 2026-12-15
+updated: 2026-12-22
 slug: patto-di-famiglia-cos-e
 tags: [Passaggio generazionale, Patto di famiglia, Successione]
 ---
@@ -46,7 +47,7 @@ Il patto riguarda l'azienda e le partecipazioni. La casa, i risparmi, il terreno
 
 Resta fuori anche un'altra cosa, che in officina si nota prima. Dal giorno dopo la firma la figlia è proprietaria. Può decidere i prezzi, ma forse non sa perché al cliente più vecchio si fa uno sconto che a listino non esiste. Può cambiare il fornitore dell'acciaio, ma nessuno le ha raccontato dell'inverno in cui quel fornitore consegnò a credito. Lo stesso vale per il testamento: [dice chi riceve l'azienda, non come si guida](/blog/passaggio-generazionale-testamento-non-basta/).
 
-Ci sono poi le ragioni della scelta. Il figlio architetto ha firmato, ha ricevuto la sua somma. Se però nessuno gli ha spiegato perché l'azienda è andata alla sorella, quella domanda resta, e torna fuori a Natale.
+Ci sono poi le ragioni della scelta. Il figlio architetto ha firmato, ha ricevuto la sua somma. Se però nessuno gli ha spiegato perché l'azienda è andata alla sorella, quella domanda resta, e torna fuori a Natale. Per aprire quel discorso prima, e senza farlo diventare una lite, servono [alcune regole pratiche su come parlare di passaggio generazionale in famiglia](/blog/passaggio-generazionale-in-famiglia-come-parlarne/).
 
 ## Prima di andare dal notaio
 
