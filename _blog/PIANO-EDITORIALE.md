@@ -21,18 +21,17 @@ Tono: concreto, caldo, mai da manuale. Frasi brevi, esempi di bottega (clienti, 
 
 ## Temi in coda (in ordine; si aggiorna togliendo quelli fatti)
 
-1. Il ruolo del commercialista nel passaggio generazionale
-2. Le regole non scritte di un'azienda: come riconoscerle prima che spariscano
-3. Clienti storici: come passarli al successore senza perderli
-4. Il rapporto con la banca quando cambia chi firma
-5. Quando il successore non è un figlio: manager esterni e passaggi fuori famiglia
-6. Registrare i racconti del fondatore: guida pratica (tempi, domande, riservatezza)
-7. Family office e trasmissione del sapere: oltre il patrimonio
-8. Cosa succede se il fondatore si ferma all'improvviso: il piano di continuità
-9. Le persone chiave: mappare chi sa cosa in azienda
-10. Storie di bottega: «La misura da controllare per prima»
-11. Riservatezza: cosa dire ai figli, cosa ai collaboratori, cosa a nessuno
-12. Intelligenza artificiale e memoria d'impresa: cosa può fare e cosa non deve fare
+1. Le regole non scritte di un'azienda: come riconoscerle prima che spariscano
+2. Clienti storici: come passarli al successore senza perderli
+3. Il rapporto con la banca quando cambia chi firma
+4. Quando il successore non è un figlio: manager esterni e passaggi fuori famiglia
+5. Registrare i racconti del fondatore: guida pratica (tempi, domande, riservatezza)
+6. Family office e trasmissione del sapere: oltre il patrimonio
+7. Cosa succede se il fondatore si ferma all'improvviso: il piano di continuità
+8. Le persone chiave: mappare chi sa cosa in azienda
+9. Storie di bottega: «La misura da controllare per prima»
+10. Riservatezza: cosa dire ai figli, cosa ai collaboratori, cosa a nessuno
+11. Intelligenza artificiale e memoria d'impresa: cosa può fare e cosa non deve fare
 
 Quando la coda finisce, proporre 5 temi nuovi coerenti con le rubriche, controllando che non si sovrappongano a quelli pubblicati.
 
