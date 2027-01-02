@@ -38,7 +38,7 @@ Quando la coda finisce, proporre 5 temi nuovi coerenti con le rubriche, controll
 ## Regole per ogni articolo
 
 - **Mai un doppione**: prima di scrivere, leggere titoli e descrizioni in `_blog/posts/`. Se il tema è già coperto, scegliere il successivo in coda.
-- Lunghezza 900–1.400 parole. Un H1 (il titolo), 3–6 sezioni `##`, almeno un elenco e una citazione `>` breve.
+- Lunghezza 1.100–1.800 parole. Un H1 (il titolo), 3–6 sezioni `##`, almeno un elenco e una citazione `>` breve.
 - **Una parola chiave principale** nel titolo, nel primo paragrafo e in un `##` (es. «passaggio generazionale», «successione aziendale», «know-how del fondatore»), senza ripeterla in modo innaturale.
 - `title` ≤ 65 caratteri, `description` 120–155 caratteri, `slug` breve in minuscolo con trattini.
 - **2 link interni** ad articoli esistenti (`/blog/<slug>/`) e, quando ha senso, uno a `/#lista`.
@@ -50,3 +50,15 @@ Quando la coda finisce, proporre 5 temi nuovi coerenti con le rubriche, controll
 ## Frequenza
 
 Un articolo ogni settimana, il martedì. Dopo la pubblicazione: IndexNow (`node _blog/indexnow.mjs <url>`) e richiesta di indicizzazione in Search Console.
+
+## Standard di qualità (2 gennaio 2027)
+
+Ogni articolo deve avere uno strumento che il lettore usa subito (modello da copiare, tabella compilata, scaletta), almeno uno schema, due o tre fonti aperte davvero, un esempio dichiarato come inventato. Meglio una sezione in meno che una frase di riempimento.
+
+Blocchi disponibili, ognuno separato da una riga vuota:
+
+- `!passi Titolo` e righe `Nome | spiegazione`: sequenza numerata.
+- `!barre Titolo` e righe `Nome | numero | testo`: barre a confronto. Con `120-180` disegna una fascia. Solo numeri con fonte, o dichiarati inventati.
+- `!bivio Titolo` e righe `Domanda? | se sì | se no`: percorso di scelta.
+- `!confronto Titolo`, poi `Colonna A | Colonna B` e le righe: due colonne.
+- Tabelle Markdown: sul telefono diventano schede.

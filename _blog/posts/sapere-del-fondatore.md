@@ -22,11 +22,27 @@ Non tutto quello che il fondatore sa ha lo stesso peso. Conviene distinguere tre
 
 **Il sapere del giudizio.** È il più prezioso e il più fragile: il margine sotto il quale un lavoro si rifiuta, quando vale la pena dire di no, quale domanda farsi davanti a un pezzo difficile. È quello che un successore impiega anni a ricostruire da solo, sbagliando.
 
+| Livello | Dove si trova | Se si perde | Come raccoglierlo |
+|---|---|---|---|
+| Fatti | Documenti, in parte nella memoria | Si ritrova, con fatica | Un elenco ordinato |
+| Relazioni | Telefonate e abitudini | Si ricostruisce in anni | Presentazioni di persona e note riservate |
+| Giudizio | Solo nella testa di chi decide | Si impara sbagliando | Racconti di casi veri |
+
 ## Come capire cosa si perderebbe domani
 
 Prima di raccogliere, conviene guardare dove sta il rischio. Bastano una settimana normale e un foglio. Ogni volta che qualcuno in azienda dice «questo chiedilo a lui», segna tre cose: chi ha chiesto, che cosa, e se la risposta è scritta da qualche parte.
 
 Dopo cinque giorni il foglio racconta molto. Alcune domande tornano sempre: sono le prime da raccogliere. Altre hanno la risposta in un documento che nessuno trova: basta mettere ordine. Poche, di solito le più importanti, non hanno altra fonte che la memoria del fondatore.
+
+Un foglio compilato potrebbe essere così:
+
+| Chi chiede | Che cosa | È scritto? |
+|---|---|---|
+| Amministrazione | Scadenza dell'assicurazione del furgone | Sì, ma nessuno sa dove |
+| Officina | Quale olio per la macchina vecchia | No |
+| Vendite | Se accettare 90 giorni da quel cliente | No |
+
+La prima riga chiede ordine. La seconda un appunto. La terza un racconto.
 
 Fai la stessa prova con le telefonate. Quali clienti chiamano solo lui? Quale fornitore tratta solo con lui? Ogni nome è un rapporto che andrà presentato, e non soltanto passato.
 

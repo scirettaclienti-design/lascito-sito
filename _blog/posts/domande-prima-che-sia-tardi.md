@@ -44,6 +44,13 @@ Allora lei cambia domanda: «Qual è l'ultimo cliente a cui hai detto di no?». 
 
 In due minuti è uscita una regola che si può usare domani: prima di accettare un ordine grande, chiedi da chi si servivano prima e perché hanno smesso.
 
+!confronto La stessa curiosità, due domande
+Troppo larga | Porta a un racconto
+«Come si guida l'azienda?» | «Qual è stata la settimana peggiore, e che cosa hai fatto il lunedì?»
+«Come scegli i clienti?» | «A chi hai detto di no l'ultima volta?»
+«Ti fidi della banca?» | «Chi hai chiamato quando mancavano i soldi per gli stipendi?»
+«Com'è il personale?» | «Chi chiameresti alle sei di mattina, e perché lui?»
+
 ## Come farle
 
 Qualche accorgimento che aiuta:
@@ -53,6 +60,19 @@ Qualche accorgimento che aiuta:
 - **Chiedi sempre un esempio.** Se la risposta è una regola generale, la domanda successiva è "mi racconti una volta in cui è successo?".
 - **Rispetta la riservatezza.** Alcune cose il fondatore vorrà dirle solo a te, o solo più avanti. Chiedigli esplicitamente chi può sentire quel racconto e quando.
 - **Non correggere.** Se un racconto ti sembra ingiusto o superato, annotalo a parte. L'archivio deve restare suo.
+
+## Un calendario di sei settimane
+
+Due domande a settimana, un quarto d'ora ciascuna. L'ordine va dal facile al delicato.
+
+| Settimana | Domande | Dove farle |
+|---|---|---|
+| 1 | 1 e 3, i clienti | In macchina, tornando da una visita |
+| 2 | 4 e 5, fornitori e banca | Davanti a una fattura vecchia |
+| 3 | 7 e 9, le persone | Dopo un giro in reparto |
+| 4 | 2 e 6, errori e garanzie | In ufficio, a porta chiusa |
+| 5 | 8 e 11, il mestiere e le regole | Con una foto dei primi anni |
+| 6 | 10 e 12, le decisioni | Con calma, senza orario |
 
 ## Dopo le domande
 
@@ -64,6 +84,20 @@ Ecco un ordine semplice per cominciare, anche da soli:
 2. Scrivi in una riga la regola che ne esce, con le parole del fondatore.
 3. Segna chi può ascoltarla: tutti, solo i figli, nessuno per ora.
 4. Rileggi la regola insieme a lui. Spesso a quel punto aggiunge la parte che mancava.
+
+Ecco la scheda compilata con l'esempio dell'officina:
+
+| Campo | Esempio |
+|---|---|
+| Domanda | Qual è l'ultimo cliente a cui hai detto di no? |
+| Regola | «Chi cambia due officine in un anno cambierà anche la terza» |
+| Quando serve | Prima di accettare un ordine grande da un cliente nuovo |
+| Chi può ascoltarla | La figlia e il responsabile preventivi |
+| Da chiedere ancora | E se l'ordine serve per pagare gli stipendi? |
+
+L'ultima riga è la più preziosa: ogni racconto apre la domanda successiva.
+
+Che l'affiancamento funzioni meglio quando è organizzato lo suggeriscono anche i dati. L'Osservatorio AUB dell'Università Bocconi, sulle aziende sopra i 20 milioni di fatturato, rileva che oltre un terzo dei passaggi avviene dopo un periodo strutturato tra senior e nuova generazione.
 
 Se vuoi capire quali racconti raccogliere per primi, abbiamo spiegato la differenza tra fatti, relazioni e giudizio nella guida al [sapere del fondatore](/blog/sapere-del-fondatore-come-non-perderlo/). Se invece stai per entrare in azienda, le stesse domande tornano utili nei [primi 100 giorni](/blog/entrare-azienda-di-famiglia-primi-100-giorni/).
 
@@ -86,3 +120,8 @@ Non insistere. Comincia senza registratore e scrivi subito dopo la regola che ha
 ### Si possono fare queste domande anche a un collaboratore storico?
 
 Sì, e conviene. Chi lavora in azienda da molti anni sa cose che il fondatore dà per scontate. Chiedi prima il permesso a entrambi e spiega a cosa serve, così nessuno pensa a un controllo.
+
+## Fonti
+
+- [Università Bocconi, «Come cambia la leadership delle imprese familiari italiane», XVII Osservatorio AUB, febbraio 2026](https://www.unibocconi.it/it/news/come-cambia-la-leadership-delle-imprese-familiari-italiane)
+- [Assolombarda, «Guida per i passaggi generazionali», a cura della cattedra AIdAF-EY dell'Università Bocconi](https://www.assolombarda.it/media/comunicati-stampa/guida-per-i-passaggi-generazionali)

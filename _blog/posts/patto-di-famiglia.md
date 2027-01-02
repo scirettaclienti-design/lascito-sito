@@ -2,7 +2,7 @@
 title: Patto di famiglia: cos'è, a cosa serve e cosa non risolve
 description: Cos'è il patto di famiglia, chi deve firmarlo e cosa succede ai figli che non ricevono l'azienda. E le domande che restano aperte dopo il notaio.
 date: 2026-12-15
-updated: 2026-12-22
+updated: 2027-01-02
 slug: patto-di-famiglia-cos-e
 tags: [Passaggio generazionale, Patto di famiglia, Successione]
 ---
@@ -31,6 +31,18 @@ Torniamo all'officina. La figlia riceve le quote; il padre, la madre e il fratel
 
 > Il momento più difficile del patto di famiglia non è la firma. È dire ad alta voce quanto vale l'azienda.
 
+## Patto, donazione o testamento
+
+| | Patto di famiglia | Donazione | Testamento |
+|---|---|---|---|
+| Quando vale | Da subito | Da subito | Dopo la morte |
+| Chi decide | Il fondatore con la famiglia | Chi dona e chi riceve | Il fondatore da solo |
+| Chi può ricevere l'azienda | Solo i discendenti | Anche altri | Anche altri |
+| Si può cambiare | Con un nuovo accordo, o con il recesso se previsto | Di regola no | Sempre |
+| Rientra nei conti tra eredi | No | Di regola sì | Va rispettata la legittima |
+
+È uno schema per orientarsi. Nella realtà gli strumenti si combinano, e la scelta si fa con il notaio.
+
 ## Dove si inciampa più spesso
 
 **Gli accordi fatti in casa.** A febbraio 2026 la Cassazione (sentenza n. 4376) si è occupata di una famiglia che nel 2008 aveva diviso le società tra i figli con un accordo privato, completo di conguagli. Quell'accordo è finito in tribunale e, diciotto anni dopo la firma, la causa è tornata ai giudici d'appello, che dovranno stabilire se fosse un patto di famiglia. Se lo era, serviva l'atto pubblico. Una scrittura firmata in salotto, insomma, può costare molto più di un notaio.
@@ -40,6 +52,17 @@ Torniamo all'officina. La figlia riceve le quote; il padre, la madre e il fratel
 **I soldi per liquidare gli altri.** Un'officina può valere molto e avere poca liquidità in cassa. Se la figlia deve pagare il fratello, bisogna sapere con quali risorse e in quanto tempo.
 
 **La famiglia che cambia.** Se dopo la firma arriva un nuovo coniuge o un altro figlio, alla morte dell'imprenditore potrà chiedere la sua parte a chi ha avuto beneficio dal patto, con gli interessi. L'accordo va quindi riguardato quando la famiglia cambia.
+
+### Un conto inventato, per capire il problema dei soldi
+
+L'officina vale 600.000 euro. Il fondatore ha moglie e due figli: in questo caso la legge riserva un quarto al coniuge e metà ai figli, in parti uguali.
+
+!barre Su che cosa si ragiona al tavolo
+Valore dell'officina | 600 | 600.000 euro
+Quota della madre, un quarto | 150 | 150.000 euro, a cui può rinunciare
+Quota del fratello, un quarto | 150 | 150.000 euro, da liquidare
+
+Se la madre rinuncia, la figlia deve comunque trovare 150.000 euro. L'officina li vale, ma forse non li ha in cassa. Per questo tempi e rate si decidono prima della firma. Le quote cambiano con la famiglia: il calcolo vero lo fa il notaio.
 
 ## Cosa il patto di famiglia non risolve
 

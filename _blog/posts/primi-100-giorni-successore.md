@@ -28,6 +28,12 @@ Il lavoro di questi mesi è soprattutto ascoltare con metodo. Qualche passo conc
 
 Quel quaderno diventa presto la cosa più utile che hai. Molte delle risposte non esistono in nessun gestionale. Per avere una traccia da cui partire, ci sono le [dodici domande da fare a chi ha fondato l'azienda](/blog/domande-da-fare-al-fondatore/).
 
+!passi I cento giorni, divisi in quattro
+Giorni 1-15 | Presentarsi, reparto per reparto. Ruolo scritto. Nessuna novità.
+Giorni 16-45 | Fare i lavori degli altri. Primi clienti insieme al fondatore.
+Giorni 46-75 | Banca, fornitori, numeri. Il quaderno ha già trenta domande.
+Giorni 76-100 | Tre cose capite, tre da cambiare, tre ancora da sapere. Su un foglio solo.
+
 ## Cosa non toccare (ancora)
 
 La tentazione più forte, specie per chi arriva da un'azienda più strutturata, è sistemare subito. Il listino che sembra vecchio, il fornitore che costa troppo, l'orario che non torna. Alcune di queste cose andranno cambiate. Non adesso.
@@ -57,6 +63,18 @@ Qualche accorgimento che aiuta:
 - **Registra i suoi racconti.** Le spiegazioni migliori arrivano per caso, in macchina tornando da un cliente. Se non le fissi, restano lì.
 
 La guida Assolombarda descrive il passaggio come un processo e non come un evento. I primi 100 giorni sono l'inizio di quel processo, non la sua fine.
+
+Un modello per dividere le decisioni, da riempire insieme. Le cifre sono inventate.
+
+| Decisione | Da solo | Insieme | Ancora il fondatore |
+|---|---|---|---|
+| Acquisti fino a 2.000 euro | X | | |
+| Sconti a clienti nuovi | | X | |
+| Sconti a clienti storici | | | X |
+| Assunzioni | | X | |
+| Nuovi debiti con la banca | | | X |
+
+Ogni tre mesi si prova a spostare una riga verso sinistra. Se non si sposta mai niente, è il segnale da portare al commercialista o a un consulente esterno.
 
 ## Dopo i 100 giorni
 
