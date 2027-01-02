@@ -638,7 +638,7 @@ header.top .brand,header.top .cta{transition:opacity .6s ease}
       </div>
     </div>
     <div class="panel rv">
-      <form id="form" method="post" data-endpoint="" novalidate hidden>
+      <form id="form" method="post" data-endpoint="https://uoziirrcnfnqrhbkqcwm.supabase.co/functions/v1/lista-accesso" novalidate>
         <label for="f-name">Nome e cognome<input id="f-name" name="name" autocomplete="name" minlength="2" maxlength="120" required></label>
         <label for="f-mail">Email<input id="f-mail" name="email" type="email" autocomplete="email" maxlength="254" required></label>
         <div class="dd" id="dd">
@@ -655,26 +655,22 @@ header.top .brand,header.top .cta{transition:opacity .6s ease}
           <input type="hidden" id="f-role" name="role" value="founder">
         </div>
         <div hidden aria-hidden="true"><label>Sito web <input type="text" name="website" tabindex="-1" autocomplete="off" maxlength="120"></label></div>
-        <label class="check" for="f-ok"><input id="f-ok" name="consent_service" type="checkbox" required><span>Acconsento al trattamento dei dati per iscrivermi e ricevere aggiornamenti sul programma pilota.</span></label>
+        <label class="check" for="f-ok"><input id="f-ok" name="consent_service" type="checkbox" required><span id="f-consent">Acconsento al trattamento dei dati per iscrivermi e ricevere aggiornamenti sul programma pilota.</span></label>
         <p class="note privacy-link"><a href="#privacy-lista">Informativa privacy</a></p>
         <button class="btn" type="submit">Entra nella lista</button>
         <p class="note form-error" id="f-msg" role="status" hidden></p>
       </form>
       <div id="f-receipt" class="ok" role="status" tabindex="-1" hidden>
         <p><b>Sei nella lista.</b></p>
-        <p>Ti abbiamo scritto un'email per confermare.</p>
+        <p>Ti scriviamo noi, di persona, per fissare il colloquio o quando si libera un posto.</p>
       </div>
-      <div id="f-confirm" hidden>
-        <button id="f-confirm-btn" class="btn" type="button">Conferma l’iscrizione</button>
-        <p class="note" id="f-confirm-msg" role="status" tabindex="-1" hidden></p>
-      </div>
-      <p class="note" id="f-contact">Per il programma pilota scrivi a <a href="mailto:ivano@lascito.eu">ivano@lascito.eu</a>.</p>
+      <p class="note" id="f-contact">Preferisci scriverci? <a href="mailto:ivano@lascito.eu">ivano@lascito.eu</a>.</p>
     </div>
   </div>
   <section class="wrap" id="privacy-lista" aria-labelledby="privacy-lista-titolo">
     <h3 id="privacy-lista-titolo">Informativa privacy</h3>
     <p>Il titolare del trattamento è Ivano Sciretta, contattabile a <a href="mailto:ivano@lascito.eu">ivano@lascito.eu</a>.</p>
-    <p>Con il tuo consenso usiamo nome, email e ruolo solo per gestire la lista, confermare l’iscrizione e contattarti per il programma pilota. I fornitori di hosting, archiviazione e invio email trattano i dati per erogare questi servizi. Per limitare gli invii automatici usiamo un’impronta protetta dell’indirizzo IP.</p>
+    <p>Con il tuo consenso usiamo nome, email e ruolo solo per gestire la lista e contattarti per il programma pilota. I dati stanno su un server nell’Unione Europea; i fornitori di hosting e archiviazione (Vercel e Supabase) li trattano per erogare questi servizi. Per limitare gli invii automatici usiamo un’impronta protetta dell’indirizzo IP.</p>
     <p>Conserviamo i dati della lista per 12 mesi dalla richiesta, salvo cancellazione anticipata. Per revocare il consenso o chiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati, scrivi a <a href="mailto:ivano@lascito.eu">ivano@lascito.eu</a>. Puoi presentare un reclamo al <a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a>.</p>
   </section>
 </section>
@@ -741,24 +737,25 @@ const seg=$('.seg');seg.querySelectorAll('button').forEach(b=>b.addEventListener
   show(opts[0]);})();
 const waitlistForm=$('#form');
 const waitlistEndpoint=waitlistForm.dataset.endpoint;
-const waitlistToken=new URLSearchParams(location.hash.slice(1)).get('confirm');
-const contact=$('#f-contact');
 const waitlistUnavailable="Il servizio è momentaneamente indisponibile. Riprova tra poco o scrivi a ivano@lascito.eu.";
 function waitlistMessage(node,text){
   node.textContent=text;
   node.hidden=!text;
 }
-async function sendWaitlist(action,body){
-  const response=await fetch(waitlistEndpoint+'waitlist-'+action,{
+function waitlistSource(){
+  const da=(new URLSearchParams(location.search).get('da')||'').replace(/[^a-z0-9-]/gi,'').slice(0,80);
+  if(da) return da;
+  try{const h=new URL(document.referrer).hostname;if(h&&h!==location.hostname)return h.slice(0,80);}catch(e){}
+  return location.pathname;
+}
+async function sendWaitlist(body){
+  const response=await fetch(waitlistEndpoint,{
     method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify(body),signal:AbortSignal.timeout(20000),
   });
   if(!response.ok) throw new Error(String(response.status));
-  const result=await response.json();
-  if(action==='submit'?result.accepted!==true:result.confirmed!==true) throw new Error('response');
+  if((await response.json()).ok!==true) throw new Error('response');
 }
-waitlistForm.hidden=!waitlistEndpoint||Boolean(waitlistToken);
-if(waitlistEndpoint) contact.firstChild.textContent='Per assistenza scrivi a ';
 waitlistForm.addEventListener('submit',async event=>{
   event.preventDefault();
   const form=event.currentTarget;
@@ -776,8 +773,9 @@ waitlistForm.addEventListener('submit',async event=>{
   submit.textContent='Invio in corso…';
   waitlistMessage(message,'');
   try {
-    await sendWaitlist('submit',{
-      name,email,role:fields.get('role'),consent_service:true,website:fields.get('website'),
+    await sendWaitlist({
+      prodotto:'lascito',nome:name,email,profilo:$('#dd-b').textContent,sito:fields.get('website'),
+      fonte:waitlistSource(),consenso:true,consenso_testo:$('#f-consent').textContent.trim(),
     });
     form.reset();
     form.hidden=true;
@@ -795,44 +793,12 @@ waitlistForm.addEventListener('submit',async event=>{
     submit.textContent='Entra nella lista';
   }
 });
-if(waitlistEndpoint&&waitlistToken){
-  const confirmation=$('#f-confirm');
-  const confirmButton=$('#f-confirm-btn');
-  const message=$('#f-confirm-msg');
-  confirmation.hidden=false;
-  confirmButton.addEventListener('click',async ()=>{
-    confirmButton.disabled=true;
-    waitlistMessage(message,'');
-    try {
-      await sendWaitlist('confirm',{token:waitlistToken});
-      history.replaceState(null,'',location.pathname+location.search+'#lista');
-      waitlistMessage(message,'Iscrizione confermata. Grazie!');
-      confirmation.classList.add('ok');
-      confirmButton.hidden=true;
-      message.focus({preventScroll:true});
-    } catch(error) {
-      waitlistMessage(message,error.message==='400'
-        ?'Il link è scaduto o non è valido. Puoi richiedere una nuova iscrizione.'
-        :waitlistUnavailable);
-      if(error.message==='400') waitlistForm.hidden=false;
-    } finally {
-      confirmButton.disabled=false;
-    }
-  });
-}
-
 
 /* ---------- Ingresso ---------- */
 let bornT=-1;const introEl=$('#intro');
 (function(){
   const done=()=>{bornT=performance.now();};
   if(!introEl){done();return;}
-  if(waitlistEndpoint&&waitlistToken){
-    introEl.classList.add('gone');
-    done();
-    requestAnimationFrame(()=>$('#f-confirm').scrollIntoView({block:'center',behavior:'instant'}));
-    return;
-  }
   if(scrollY>innerHeight*.5){introEl.classList.add('gone');done();return;}
   document.documentElement.classList.add('intro-on');document.documentElement.style.overflow='hidden';
   let left=false;

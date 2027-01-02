@@ -174,7 +174,7 @@ for (const p of posts) {
   }) + `
 <main class="wrap"><article><header><nav class="crumb" aria-label="Percorso"><a href="/">Lascito</a> / <a href="/blog/">Blog</a></nav><span class="eyebrow">${esc(p.tags[0] ?? "Lascito")}</span><h1>${esc(p.title)}</h1><p class="lead">${esc(p.description)}</p><p class="meta">${esc(AUTORE.name)} · <time datetime="${p.date}">${dataIt(p.date)}</time> · ${p.minuti} min di lettura</p></header>
 <div class="prose">${p.html}</div>
-<aside class="join"><span class="eyebrow">Programma pilota · 10 famiglie</span><h2>Scrivi il primo capitolo.</h2><p>Lascito raccoglie a voce come guidi l'azienda, lo ordina e lo consegna a chi viene dopo. Chi entra ora ha priorità e un colloquio di venti minuti.</p><a class="btn" href="/#lista">Entra nella lista d'attesa</a></aside></article>
+<aside class="join"><span class="eyebrow">Programma pilota · 10 famiglie</span><h2>Scrivi il primo capitolo.</h2><p>Lascito raccoglie a voce come guidi l'azienda, lo ordina e lo consegna a chi viene dopo. Chi entra ora ha priorità e un colloquio di venti minuti.</p><a class="btn" href="/?da=${p.slug}#lista">Entra nella lista d'attesa</a></aside></article>
 ${correlati.length ? `<section class="more"><h2>Continua a leggere</h2><div class="grid">${correlati.map(card).join("")}</div></section>` : ""}</main>
 ` + foot);
 }

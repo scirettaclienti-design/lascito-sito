@@ -2,6 +2,7 @@
 title: Entrare nell'azienda di famiglia: i primi 100 giorni
 description: Cosa fare e cosa non toccare quando entri nell'azienda di famiglia: una guida ai primi 100 giorni del successore, tra persone, clienti e banca.
 date: 2026-12-08
+updated: 2027-01-02
 slug: entrare-azienda-di-famiglia-primi-100-giorni
 tags: [Successori, Passaggio generazionale, Primi 100 giorni]
 ---
@@ -64,6 +65,24 @@ Alla fine del terzo mese conviene fermarsi e mettere nero su bianco tre cose: co
 Il quaderno delle domande, intanto, si sarà riempito. Molte risposte le avrai avute a voce, in corridoio, una volta sola. È il materiale che Lascito aiuta a raccogliere: il fondatore racconta, i racconti vengono ordinati per tema, lui decide chi li legge e quando. Se state affrontando questo passaggio in famiglia, puoi [entrare nella lista d'attesa del programma pilota](/#lista).
 
 *Questo articolo non è una consulenza legale o fiscale: per gli strumenti giuridici del passaggio rivolgiti al tuo notaio o commercialista.*
+
+## Domande frequenti
+
+### Cosa fare il primo giorno nell'azienda di famiglia?
+
+Presentati reparto per reparto, di' con parole semplici qual è il tuo ruolo e chiedi a ognuno che cosa fa. Non annunciare cambiamenti. Il primo giorno le persone vogliono capire se ascolti.
+
+### Meglio lavorare prima in un'altra azienda?
+
+Aiuta, perché arrivi con un mestiere e con il rispetto di chi ti ha visto lavorare altrove. Non è una condizione obbligata: se entri subito, conta avere un ruolo scritto e qualcuno, oltre al genitore, che ti dica quando sbagli.
+
+### Quando si può cominciare a cambiare qualcosa?
+
+Dopo i primi tre mesi, partendo da una cosa piccola che conosci bene e di cui hai capito l'origine. Prima conviene raccogliere le domande e le risposte, così ogni modifica ha un motivo che sai spiegare.
+
+### Come farsi rispettare dai collaboratori storici?
+
+Chiedi il loro parere e poi fai vedere che lo hai usato. Chi lavora lì da vent'anni riconosce in fretta chi vuole imparare. Non correggere nessuno davanti agli altri, e mantieni le piccole promesse.
 
 ## Fonti
 
