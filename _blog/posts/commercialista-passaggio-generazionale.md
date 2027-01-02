@@ -2,6 +2,7 @@
 title: Il ruolo del commercialista nel passaggio generazionale
 description: Cosa fa il commercialista nel passaggio generazionale, quando chiamarlo, cosa portargli al primo incontro e cosa resta da decidere alla famiglia.
 date: 2026-12-29
+updated: 2027-01-02
 slug: commercialista-passaggio-generazionale
 tags: [Passaggio generazionale, Commercialista, Fondatori]
 ---
@@ -39,6 +40,12 @@ C'è poi una novità di calendario. Dal 1° gennaio 2027 si applica il nuovo Tes
 
 Qui citiamo questi casi per un motivo solo: un'agevolazione si conserva negli anni dopo la firma, con le scelte di ogni giorno. Affittare un ramo d'azienda, vendere una partecipazione, far entrare un socio: ogni mossa va verificata prima, non dopo.
 
+!passi Il lavoro nel tempo
+Prima | Fotografia di quote, debiti, immobili. Ascolto di ciò che vuole la famiglia.
+Scelta | Confronto tra gli strumenti: costo fiscale e impegno di gestione.
+Firma | I numeri passano al notaio, che prepara l'atto.
+Cinque anni dopo | Ogni vendita, affitto o nuovo socio si controlla prima. È qui che si perde l'esenzione.
+
 ## Cosa portare al primo incontro
 
 Il primo incontro dedicato al passaggio non è la solita riunione sul bilancio. Conviene prepararlo come si prepara la visita a un cliente importante.
@@ -50,6 +57,19 @@ Il primo incontro dedicato al passaggio non è la solita riunione sul bilancio. 
 5. **Le domande dei figli.** Meglio scriverle prima, anche se sembrano ingenue.
 
 Se c'è già un testamento o un'idea di patto di famiglia, va detto subito. Il [patto di famiglia](/blog/patto-di-famiglia-cos-e/) chiede di sedersi tutti allo stesso tavolo, e il commercialista è spesso chi prepara la valutazione su cui si calcola la quota di chi non riceve l'azienda.
+
+## Chi chiamare per che cosa
+
+| La domanda | A chi farla |
+|---|---|
+| Quanto vale l'azienda e chi possiede cosa? | Commercialista, con una stima esterna se serve |
+| Quale atto ci vuole, e chi deve firmarlo? | Notaio |
+| Che cosa paghiamo, e a quali condizioni no? | Commercialista |
+| E se un figlio non è d'accordo? | Notaio, poi avvocato o mediatore |
+| Chi è pronto a guidare? | La famiglia |
+| Perché quel cliente paga così? | Il fondatore |
+
+Le ultime due righe non hanno un professionista. Vanno messe in agenda lo stesso.
 
 ## Cosa il commercialista non può fare al posto vostro
 

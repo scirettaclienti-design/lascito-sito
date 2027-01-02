@@ -2,6 +2,7 @@
 title: Passaggio generazionale in famiglia: come parlarne senza litigare
 description: Quando aprire il discorso, chi invitare, cosa dire e cosa evitare: una guida pratica per parlare di passaggio generazionale in famiglia senza rompere.
 date: 2026-12-22
+updated: 2027-01-02
 slug: passaggio-generazionale-in-famiglia-come-parlarne
 tags: [Successori, Passaggio generazionale, Famiglia]
 ---
@@ -21,6 +22,12 @@ Il primo passo è capire di cosa si sta parlando. La cattedra AIDAF-EY dell'Univ
 
 Quasi tutte le liti nascono quando i tre piani si mescolano. «Chi guiderà l'officina» è una domanda sull'azienda. «Quanto spetta a me» è una domanda sulla proprietà. «Perché a lei sì e a me no» è una domanda sulla famiglia. Se le metti nella stessa frase, nessuno risponde a nessuna.
 
+| Tavolo | Di che cosa si parla | Chi si siede | Una domanda da cui partire |
+|---|---|---|---|
+| Famiglia | Valori, rapporti, attese | Tutti, anche chi non lavora in azienda | Che cosa non vogliamo perdere? |
+| Azienda | Ruoli, stipendi, decisioni | Chi ci lavora | Chi fa che cosa, da quando? |
+| Proprietà | Quote e condizioni | Soci e futuri soci, con i professionisti | Chi possiede, e con quali regole? |
+
 > La domanda «a chi va l'azienda» contiene almeno tre domande. Conviene farle una per volta.
 
 Gli stessi materiali Bocconi aggiungono un'osservazione utile: le cause vere di un conflitto sono spesso diverse da quelle che si vedono. Il fratello che contesta lo stipendio della sorella forse non pensa ai soldi. Pensa che nessuno gli abbia mai chiesto se voleva entrare.
@@ -38,9 +45,23 @@ Non esiste una frase giusta. Esistono però abitudini che aiutano, e sono le ste
 
 Il fondatore, da parte sua, può fare una cosa sola che cambia il clima: dire ad alta voce che il tema esiste e che vuole affrontarlo. In molte famiglie i figli tacciono perché temono di sembrare impazienti.
 
+!passi La prima riunione, in un'ora
+10 minuti | Il fondatore dice perché ha chiesto l'incontro. Nessuno risponde ancora.
+20 minuti | Un giro di parola: che cosa vorrei, che cosa temo. Una persona alla volta.
+20 minuti | Un tema solo, tra chi lavora, chi decide, chi resta fuori.
+10 minuti | Che cosa abbiamo deciso, che cosa no, quando ci rivediamo.
+
+La riunione si chiude anche se il tema non è finito. Fermarsi con la voglia di continuare è meglio che arrivare stanchi alla frase sbagliata.
+
 ## Cosa evitare, anche con le migliori intenzioni
 
 Ci sono frasi che chiudono una conversazione in pochi secondi. «Tanto si sa che toccherà a te» (detto davanti agli altri figli). «Ne parliamo quando sarà il momento». «Io ho fatto tutto da solo, arrangiatevi anche voi». Nessuna è cattiva. Tutte rimandano il problema a un giorno in cui il fondatore potrebbe non esserci a spiegarlo.
+
+!confronto Dirlo in un altro modo
+Chiude | Apre
+«Tanto si sa che toccherà a te» | «Tu che cosa vorresti fare, tra cinque anni?»
+«Ne parliamo quando sarà il momento» | «Ne parliamo giovedì 21, alle cinque»
+«Perché a lei sì e a me no?» | «Mi spieghi come hai ragionato?»
 
 Gli studi raccolti dalla cattedra Bocconi mettono in guardia anche dal contrario: le famiglie dove sembra andare tutto bene, e dove nessuno ha mai litigato, a volte hanno solo smesso di dirsi le cose. Un disaccordo detto con calma è più sano di un silenzio di vent'anni.
 

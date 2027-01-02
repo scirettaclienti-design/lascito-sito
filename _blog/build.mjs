@@ -16,20 +16,52 @@ const inline = (s) => esc(s)
   .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a href="${u}"${/^https?:/.test(u) && !u.startsWith(SITE) ? ' rel="noopener" target="_blank"' : ""}>${t}</a>`)
   .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
   .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+// Blocchi grafici: !breve, !passi, !barre, !confronto, !bivio (sintassi in PIANO-EDITORIALE.md)
+function grafico(tipo, titolo, righe) {
+  const c = righe.map((x) => x.split('|').map((y) => y.trim()))
+  const fig = (dentro) => `<figure class="sch ${tipo}"><figcaption>${inline(titolo)}</figcaption>${dentro}</figure>`
+  if (tipo === 'breve') return `<aside class="breve" aria-label="In breve"><p>In breve</p><ul>${righe.map((x) => `<li>${inline(x.replace(/^- /, ''))}</li>`).join('')}</ul></aside>`
+  if (tipo === 'passi') return fig(`<ol>${c.map(([a, b]) => `<li><strong>${inline(a)}</strong><span>${inline(b)}</span></li>`).join('')}</ol>`)
+  if (tipo === 'bivio') return fig(`<ol>${c.map(([d, si, no]) => `<li><strong>${inline(d)}</strong><span><b>Sì</b> ${inline(si)}</span><span><b>No</b> ${inline(no)}</span></li>`).join('')}</ol>`)
+  if (tipo === 'confronto') {
+    const [[a, b], ...r] = c
+    return fig(`<div><div><strong>${inline(a)}</strong><ul>${r.map((x) => `<li>${inline(x[0])}</li>`).join('')}</ul></div><div><strong>${inline(b)}</strong><ul>${r.map((x) => `<li>${inline(x[1])}</li>`).join('')}</ul></div></div>`)
+  }
+  if (tipo === 'barre') {
+    const v = c.map(([, x]) => x.split('-').map(Number))
+    if (v.flat().some(Number.isNaN)) throw new Error(`barre «${titolo}»: valori non numerici`)
+    const max = Math.max(...v.flat())
+    return fig(`<dl>${c.map(([a, , t], i) => { const [da, al] = v[i].length > 1 ? v[i] : [0, v[i][0]]; return `<div><dt>${inline(a)}</dt><dd><i aria-hidden="true"><u style="left:${(da / max * 100).toFixed(1)}%;width:${((al - da) / max * 100).toFixed(1)}%"></u></i><span>${inline(t)}</span></dd></div>` }).join('')}</dl>`)
+  }
+  throw new Error(`blocco sconosciuto: !${tipo}`)
+}
+
+const tabella = (righe) => {
+  const c = righe.map((x) => x.replace(/^\||\|$/g, "").split("|").map((y) => y.trim()));
+  return `<div class="tab" tabindex="0" role="region" aria-label="Tabella"><table><thead><tr>${c[0].map((x) => `<th scope="col">${inline(x)}</th>`).join("")}</tr></thead><tbody>${c.slice(2).map((r) => `<tr>${r.map((x, j) => j ? `<td data-l="${esc(c[0][j])}">${inline(x)}</td>` : `<th scope="row" data-l="${esc(c[0][0])}">${inline(x)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+};
 function md(src) {
   const out = []; let list = null, para = [], quote = [];
   const flush = () => {
     if (para.length) { out.push(`<p>${inline(para.join(" "))}</p>`); para = []; }
-    if (list) { out.push(`<${list.t}>${list.items.map((i) => `<li>${inline(i)}</li>`).join("")}</${list.t}>`); list = null; }
+    if (list) { out.push(`<${list.t}${list.n > 1 ? ` start="${list.n}"` : ""}>${list.items.map((i) => `<li>${inline(i)}</li>`).join("")}</${list.t}>`); list = null; }
     if (quote.length) { out.push(`<blockquote><p>${inline(quote.join(" "))}</p></blockquote>`); quote = []; }
   };
-  for (const raw of src.split("\n")) {
+  // blocchi grafici e tabelle: resi a parte e rimessi al loro posto
+  const pronti = [];
+  const corpo = src.split(/\n\s*\n/).map((b) => {
+    const r = b.trim().split("\n"), g = r[0].match(/^!(\w+) ?(.*)$/);
+    if (g) pronti.push(grafico(g[1], g[2], r.slice(1))); else if (r[0].startsWith("|")) pronti.push(tabella(r)); else return b;
+    return `@@${pronti.length - 1}`;
+  }).join("\n\n");
+  for (const raw of corpo.split("\n")) {
     const l = raw.trimEnd(); let m;
     if (!l.trim()) { flush(); continue; }
+    if ((m = l.match(/^@@(\d+)$/))) { flush(); out.push(pronti[m[1]]); continue; }
     if ((m = l.match(/^(#{2,3})\s+(.*)/))) { flush(); const id = slugify(m[2]); out.push(`<h${m[1].length} id="${id}">${inline(m[2])}</h${m[1].length}>`); continue; }
     if ((m = l.match(/^>\s?(.*)/))) { if (para.length || list) flush(); quote.push(m[1]); continue; }
     if ((m = l.match(/^[-*]\s+(.*)/))) { if (para.length || quote.length) flush(); if (!list || list.t !== "ul") { flush(); list = { t: "ul", items: [] }; } list.items.push(m[1]); continue; }
-    if ((m = l.match(/^\d+\.\s+(.*)/))) { if (para.length || quote.length) flush(); if (!list || list.t !== "ol") { flush(); list = { t: "ol", items: [] }; } list.items.push(m[1]); continue; }
+    if ((m = l.match(/^\d+\.\s+(.*)/))) { if (para.length || quote.length) flush(); if (!list || list.t !== "ol") { flush(); list = { t: "ol", n: parseInt(l), items: [] }; } list.items.push(m[1]); continue; }
     if (list) { list.items[list.items.length - 1] += " " + l.trim(); continue; }
     para.push(l.trim());
   }
@@ -112,6 +144,22 @@ article header .meta{margin-top:22px;padding-bottom:30px;border-bottom:1px solid
 .more{padding-block:56px 96px;border-top:1px solid var(--line);margin-top:64px}.more h2{font-size:30px;margin-bottom:6px}.more .grid{padding-block:18px 0}
 footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-area-inset-bottom,0px));color:var(--faint);font-size:13px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between}footer a{color:inherit}footer .brand .bwm{height:18px;width:75px}footer .brand .bsym{width:24px;height:24px}
+.sch{margin:26px 0 30px;padding:20px 22px 22px;border:1px solid var(--line);border-radius:14px;font-size:15px;line-height:1.45}
+.sch figcaption{font-weight:600;color:var(--ivory);margin-bottom:16px;font-size:16px}
+.sch strong{display:block;margin-bottom:4px}
+.prose .sch ol,.prose .sch ul{list-style:none;margin:0;padding:0}.prose .sch li{margin:0}
+.passi ol{counter-reset:p}.prose .passi li{counter-increment:p;position:relative;padding:0 0 18px 42px}
+.passi li:before{content:counter(p);position:absolute;left:0;top:-2px;width:26px;height:26px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:13px;color:var(--gold)}
+.passi li:not(:last-child):after{content:"";position:absolute;left:13px;top:30px;bottom:6px;width:1px;background:var(--line)}.prose .passi li:last-child{padding-bottom:0}
+.confronto>div{display:grid;grid-template-columns:1fr 1fr;gap:14px}.confronto>div>div{padding:14px 16px;border:1px solid var(--line);border-radius:10px}.confronto>div>div:last-child{border-color:var(--gold)}
+.prose .confronto li{padding:8px 0;border-top:1px solid var(--line)}
+.prose .bivio li{padding:14px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}.bivio li strong{grid-column:1/-1}.bivio b{color:var(--gold);margin-right:6px}
+.sch dl{margin:0;display:grid;gap:14px}.sch dt{font-weight:600;color:var(--ivory)}.sch dd{margin:4px 0 0}
+.sch dd i{display:block;position:relative;height:12px;border-radius:6px;background:var(--line);overflow:hidden}.sch dd u{position:absolute;top:0;bottom:0;min-width:3px;border-radius:6px;background:var(--gold)}.sch dd span{display:block;margin-top:5px;color:var(--muted);font-size:14px}
+@media(max-width:720px){.confronto>div,.prose .bivio li{grid-template-columns:1fr}.sch{padding:18px 16px}}
+.tab{overflow-x:auto;margin:26px 0 30px}.tab table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px;line-height:1.45}.tab th,.tab td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}.tab th{color:var(--gold);font-weight:600}
+.prose .sch strong{font-size:inherit}.tab tbody th{color:inherit;width:30%}@media(max-width:720px){.prose .tab{overflow:visible;border:0;margin:20px 0 26px}.prose .tab table{min-width:0;display:block}.prose .tab thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.prose .tab tbody,.prose .tab tr,.prose .tab th,.prose .tab td{display:block}.prose .tab tr{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}.prose .tab tbody th,.prose .tab tbody td{border:0;padding:0;width:auto}.prose .tab td{margin-top:8px}.prose .tab tbody th:before,.prose .tab td:before{font-weight:400;content:attr(data-l);display:block;font-size:13px;color:var(--muted)}.prose .tab td:empty,.prose .tab [data-l=""]:before{display:none}}
+
 @media (max-width:560px){nav.links .hide-s{display:none}nav.links{gap:14px;font-size:12px}nav.links .cta{padding:8px 13px}.card{padding:22px}}`;
 const head = ({ title, description, url, type = "website", ld = [], extra = "" }) => `<!doctype html>
 <html lang="it">

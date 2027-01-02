@@ -47,6 +47,14 @@ Conviene vederli insieme, perché nessuno sostituisce gli altri.
 - **Il patto di famiglia** trasferisce l'azienda o le quote mentre il fondatore è in vita, con la firma di chi ha diritto a una quota.
 - **Il racconto** trasferisce i criteri: clienti, persone, errori, motivi. Non ha valore legale, ma è quello che il successore apre il lunedì mattina.
 
+| | Testamento | Patto di famiglia | Racconto |
+|---|---|---|---|
+| Che cosa passa | I beni | L'azienda o le quote | I criteri per guidarla |
+| Quando | Dopo il fondatore | Mentre è in vita | Mentre è in vita, con i tempi che sceglie |
+| Con chi si fa | Da solo, meglio con il notaio | Con la famiglia, dal notaio | Con chi ascolta |
+| Risponde alle domande | No | Solo su quote e somme | Sì, è fatto per questo |
+| Valore legale | Sì | Sì | No |
+
 Secondo il rapporto «Radici nel futuro 2026» di Teha Group e Chiomenti, solo il 25% delle imprese familiari ha adottato strumenti per il trasferimento delle quote, e il 40% ha un piano di successione per i vertici. Se sono pochi quelli che hanno preparato le carte, è facile immaginare quanti abbiano preparato il resto.
 
 ## Un caso inventato: le quote a posto, il cliente perso
@@ -54,6 +62,12 @@ Secondo il rapporto «Radici nel futuro 2026» di Teha Group e Chiomenti, solo i
 Un'impresa di infissi passa dal padre al figlio. Il testamento è chiaro, le quote sono divise bene, nessuno litiga. Dopo due mesi il cliente più vecchio chiede uno sconto e il figlio, per cortesia, glielo concede. La settimana dopo lo chiedono altri due.
 
 Il padre quello sconto lo aveva sempre negato, con una frase che in officina conoscevano tutti tranne il figlio: «A lui il prezzo lo tengo fermo e gli regalo la posa». Un minuto di racconto avrebbe salvato un listino.
+
+!confronto Che cosa aveva in mano il figlio
+Nei documenti | Nella testa del padre
+Chi possiede le quote | Perché a quel cliente non si fa sconto
+Chi firma in banca | Chi chiamare in banca quando serve davvero
+L'elenco dei clienti | Quali clienti parlano tra loro
 
 ## Perché si rimanda
 
