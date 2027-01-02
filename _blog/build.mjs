@@ -100,7 +100,7 @@ const posts = readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
 }).filter((p) => !p.draft).sort((a, b) => b.date.localeCompare(a.date));
 
 // ---------- impaginazione condivisa ----------
-const ICON = readFileSync(join(ROOT, "index.html"), "utf8").match(/<link rel="icon"[^>]+>/)?.[0] ?? "";
+const ICON = readFileSync(join(ROOT, "index.html"), "utf8").match(/<link rel="(?:icon|apple-touch-icon)"[^>]+>/g)?.join("\n") ?? "";
 const SVG = readFileSync(join(ROOT, "index.html"), "utf8").match(/<path id="lp1"[\s\S]*?<\/symbol>/)?.[0] ?? "";
 const brand = `<a class="brand" href="/" aria-label="Lascito, torna alla home"><svg class="bsym" viewBox="0 0 100 100" aria-hidden="true"><use href="#lsym"/></svg><svg class="bwm" viewBox="0 -64 282 68" aria-hidden="true"><use href="#lwm" fill="#f5efe2"/><circle cx="274" cy="-4" r="4.6" fill="#cc956c"/></svg></a>`;
 const CSS = `:root{--ink:#0B0910;--ink-2:#15121B;--ivory:#F4EEE3;--muted:#C2B8A8;--faint:#8E8579;--gold:#E2B46C;--gold-2:#F2D39A;--line:rgba(244,238,227,.12);
